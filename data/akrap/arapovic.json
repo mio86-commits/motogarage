@@ -1,0 +1,21 @@
+{
+  "id": "arapovic",
+  "order": 0,
+  "title": "arapovic",
+  "price": "28000",
+  "desc": "Без пробега по РФ",
+  "status": "В пути",
+  "image": "/images/uploads/i-img1200x900-179549600442773glajm74153.webp",
+  "gallery": [
+    [
+      "/images/uploads/i-img1200x900-17954960046125sjwvum74153.webp",
+      "/images/uploads/i-img1200x900-17954960045922p9fsbh74153.webp",
+      "/images/uploads/i-img900x1200-17954960045164dszskp74153.webp",
+      "/images/uploads/i-img1200x900-17954960044917vlopkl74153.webp",
+      "/images/uploads/i-img1200x900-17954960044480oxgb4u74153.webp"
+    ]
+  ],
+  "specs": [],
+  "features": [],
+  "body": "Без пробега по РФ. Состояние отличное."
+}

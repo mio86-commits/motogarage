@@ -26,11 +26,15 @@ collections:
     label: "Мотоциклы"
     folder: "data/moto"
     create: true
-    # ИСПРАВЛЕНО: теперь имя файла берется из поля ID
     slug: "{{fields.id}}" 
     extension: "json"
     fields:
-      - { label: "ID (ссылка на товар)", name: "id", widget: "string", hint: "Только латиница и дефисы (например, kawasaki-ninja-400)" }
+      - label: "ID (ссылка на товар)"
+        name: "id"
+        widget: "string"
+        hint: "Только латиница в нижнем регистре и дефисы (например, kawasaki-ninja-400)"
+        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        pattern_message: "Ошибка! Используйте только маленькие латинские буквы, цифры и дефисы. Без пробелов и заглавных букв."
       - { label: "Порядок (1, 2, 3...)", name: "order", widget: "number", default: 0, hint: "Чем меньше число, тем выше товар на главной" }
       - { label: "Название", name: "title", widget: "string" }
       - { label: "Цена", name: "price", widget: "string" }
@@ -70,11 +74,15 @@ collections:
     label: "Выхлоп Akrapovič"
     folder: "data/akrap"
     create: true
-    # ИСПРАВЛЕНО: теперь имя файла берется из поля ID
     slug: "{{fields.id}}"
     extension: "json"
     fields:
-      - { label: "ID (ссылка на товар)", name: "id", widget: "string", hint: "Только латиница и дефисы (например, akrap-yamaha-mt09)" }
+      - label: "ID (ссылка на товар)"
+        name: "id"
+        widget: "string"
+        hint: "Только латиница в нижнем регистре и дефисы (например, akrapovic-yamaha-mt09)"
+        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        pattern_message: "Ошибка! Используйте только маленькие латинские буквы, цифры и дефисы. Без пробелов и заглавных букв."
       - { label: "Порядок (1, 2, 3...)", name: "order", widget: "number", default: 0, hint: "Чем меньше число, тем выше товар на главной" }
       - { label: "Название", name: "title", widget: "string" }
       - { label: "Цена", name: "price", widget: "string" }

@@ -1,25 +1,12 @@
 {
-  "body": "Akrapovic Racing Line (Carbon)\nMT-09 14-20 /XSR900 16-20 /tracer 14-21\nБез пробега по РФ.\nСостояние Отличное.",
+  "id": "akrap-carbon",
+  "order": 0,
+  "title": "Глушитель Akrapovic Yamaha MT-09",
   "price": "79 000 ₽",
   "desc": "Yamaha MT-09 / XSR900 / Tracer. В пути.",
-  "gallery": [
-    {
-      "image": "c2.jpg"
-    },
-    {
-      "image": "c3.jpg"
-    },
-    {
-      "image": "c4.jpg"
-    },
-    {
-      "image": "c5.jpg"
-    },
-    {
-      "image": "c6.jpg"
-    }
-  ],
-  "status": "В пути",
+  "status": "Продан",
+  "image": "ak4.jpg",
+  "gallery": [],
   "specs": [
     {
       "label": "Совместимость",
@@ -30,16 +17,7 @@
       "value": "Отличное"
     }
   ],
-  "title": "Глушитель Akrapovic Yamaha MT-09",
-  "id": "akrap-carbon",
-  "image": "ak4.jpg",
-  "docs": "Доставим в Новосибирск.",
-  "features": [
-    {
-      "text": "Полный комплект для установки"
-    },
-    {
-      "text": "Без пробега по РФ"
-    }
-  ]
+  "features": [],
+  "body": "Akrapovic Racing Line (Carbon)\nMT-09 14-20 /XSR900 16-20 /tracer 14-21\nБез пробега по РФ.\nСостояние Отличное.",
+  "docs": "Доставим в Новосибирск."
 }

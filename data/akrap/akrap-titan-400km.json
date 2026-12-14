@@ -1,20 +1,21 @@
 {
   "id": "akrap-titan-400km",
+  "order": 0,
   "title": "Akrapovič Titan (400 км)",
   "price": "90 000 ₽",
   "desc": "Yamaha MT-09. Состояние нового.",
-  "status": "В пути",
+  "status": "Продан",
   "image": "ak5.jpg",
   "gallery": [
-    {
-      "image": "l2.jpg"
-    },
-    {
-      "image": "l3.jpg"
-    },
-    {
-      "image": "l4.jpg"
-    }
+    [
+      "/images/uploads/i-img1200x900-179429533353404sh5rp1210.webp"
+    ],
+    [
+      "/images/uploads/i-img1200x900-17942953335157rwibu336.webp"
+    ],
+    [
+      "/images/uploads/i-img1200x900-179429533353404sh5rp1210.webp"
+    ]
   ],
   "specs": [
     {
@@ -30,13 +31,7 @@
       "value": "400 км по Японии"
     }
   ],
-  "features": [
-    {
-      "text": "Практически новый выхлоп"
-    },
-    {
-      "text": "Полный комплект для установки"
-    }
-  ],
+  "features": [],
+  "body": "",
   "docs": "В пути в Новосибирск."
 }
